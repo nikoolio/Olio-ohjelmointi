@@ -7,7 +7,8 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
 add_executable(h4 main.cpp
     engine.h engine.cpp
-    wheel.h wheel.cpp)
+    wheel.h wheel.cpp
+    car.h car.cpp)
 
 include(GNUInstallDirs)
 install(TARGETS h4
