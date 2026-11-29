@@ -22,6 +22,11 @@ Car::Car(string brand, string model)
 {
     this->brand=brand;
     this->model=model;
+    objEngine = make_unique<Engine>();
+    objWheel1 = make_unique<Wheel>();
+    objWheel2 = make_unique<Wheel>();
+    objWheel3 = make_unique<Wheel>();
+    objWheel4 = make_unique<Wheel>();
 }
 
 void Car::setBrand(string brand)

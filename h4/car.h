@@ -12,7 +12,8 @@ class Car
 {
 private:
     // renkaat on tehty erillisinä olioina, koska näin oli tehtävänannossa,
-    //mutta parempi vaihtoehto olisi tehdä vektori renkaista
+    //mutta parempi vaihtoehto olisi tehdä vektori renkaista.
+    //Silloin koodi olisi yksinkertaisempaa ja helpompaa ylläpitää
     unique_ptr<Engine> objEngine;
     unique_ptr<Wheel> objWheel1;
     unique_ptr<Wheel> objWheel2;

@@ -1,9 +1,12 @@
 #include <iostream>
-
-using namespace std;
-
+#include "engine.h"
+#include "wheel.h"
+#include "car.h"
 int main()
 {
-    cout << "Hello World!" << endl;
+    Car myCar("Toyota", "Corolla");
+    myCar.setEngine();
+    myCar.setWheels();
+    myCar.printDetails();
     return 0;
 }
