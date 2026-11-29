@@ -11,6 +11,7 @@ class Engine {
     +Engine()
     +Engine(int, double)
     +getHorsepower() : int
+    +setHorsepower(int) : void
     +getDisplacement() : double
     +setDisplacement(double) : void
 }
