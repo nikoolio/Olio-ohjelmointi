@@ -14,6 +14,8 @@ private:
     // renkaat on tehty erillisinä olioina, koska näin oli tehtävänannossa,
     //mutta parempi vaihtoehto olisi tehdä vektori renkaista.
     //Silloin koodi olisi yksinkertaisempaa ja helpompaa ylläpitää
+    //Car-konstruktorissa pitää muistaa luoda oliot auton osille
+    //Olioiden ei tarvitse olla jaettuja, joten unique_ptr on hyvä valinta
     unique_ptr<Engine> objEngine;
     unique_ptr<Wheel> objWheel1;
     unique_ptr<Wheel> objWheel2;

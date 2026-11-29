@@ -49,12 +49,14 @@ string Car::getModel()
 
 void Car::setEngine()
 {
+    //Tehtävänannossa haluttiin asettaa tilavuudeksi 2.0 ja hevosvoimiksi 150.
     objEngine->setDisplacement(2.0);
     objEngine->setHorsepower(150);
 }
 
 void Car::setWheels()
 {
+    //Asetetaan kaikkien renkaiden kooksi 17 tuumaa ja tyypiksi talvirengas.
     objWheel1->setSize(17);
     objWheel1->setType("talvirengas");
     objWheel2->setSize(17);
