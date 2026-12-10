@@ -20,8 +20,8 @@ Lisää luokkaan: (h-tiedostoon)
 - public metodi void startToWait();
 - signals osioon signaali void readyToSay();
 - public slots osio ja siihen metodi void sayHelloSlot();
-- Lisää \#include <QThread>
-- Lisää myös \#include <QCoreApplication>, jos se puuttuu
+- Lisää \#include \<QThread>
+- Lisää myös \#include \<QCoreApplication>, jos se puuttuu
 
 Kirjoita metodien toteutukset (cpp-tiedostoon)
 - startToWait() -metodiin seuraava koodi:
@@ -36,7 +36,12 @@ Kirjoita luokan muodostimeen rivit:
 connect... 
 qDebug()<<"End";
 
-Muokkaa edellä tuota connect-riviä, niin että readyToSay-signaali yhdistetään slottiin sayHelloSlot. Tuon connect-funktion syntaksi on kuvattu sivulla https://peatutor.com/qt/signal_slot.php
+Muokkaa edellä tuota connect-riviä, niin että readyToSay-signaali yhdistetään slottiin sayHelloSlot. 
+
+Tuon connect-funktion syntaksi on kuvattu sivulla https://peatutor.com/qt/signal_slot.php
+
 Luo main.cpp:ssä luokan ExampleClass-olio ja kutsu sen metodia startToWait
-Testaa sovellustasi
-Huom! qDebug toimii myös näin qDebug("Terve");, mutta yllä oleva tapa on uudempi.
+
+Testaa sovellustasi.
+
+**Huom!** qDebug toimii myös näin qDebug("Terve");, mutta yllä oleva tapa on uudempi.
