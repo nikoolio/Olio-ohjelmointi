@@ -1,4 +1,4 @@
-#Harjoitus6b (Qt-konsolisovellus)
+# Harjoitus6b (Qt-konsolisovellus)
 
 **HUOM!:** Luo kullekin luokalle erillinen h-tiedosto ja cpp-tiedosto.
 
@@ -20,8 +20,8 @@ Lisää luokkaan: (h-tiedostoon)
 - public metodi void startToWait();
 - signals osioon signaali void readyToSay();
 - public slots osio ja siihen metodi void sayHelloSlot();
-- Lisää #include <QThread>
-- Lisää myös #include <QCoreApplication>, jos se puuttuu
+- Lisää \#include <QThread>
+- Lisää myös \#include <QCoreApplication>, jos se puuttuu
 
 Kirjoita metodien toteutukset (cpp-tiedostoon)
 - startToWait() -metodiin seuraava koodi:
