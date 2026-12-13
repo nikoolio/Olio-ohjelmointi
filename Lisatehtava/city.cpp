@@ -1,9 +1,10 @@
 #include "city.h"
+#include <iostream>
 
-City::City(string n, int d, int di) {
+City::City(std::string n, int d, int di) {
     this->name = n;
     this->distances.push_back(d);
-    this->distanced.push_back(di);
+    this->distances.push_back(di);
 }
 void City::setDistance(const int d)
 {
@@ -13,11 +14,11 @@ int City::getDistance(int i)
 {
     return this->distances.at(i);
 }
-void City::setName(const string n)
+void City::setName(const std::string n)
 {
     this->name = n;
 }
-string City::getName()
+std::string City::getName()
 {
     return this->name;
 }

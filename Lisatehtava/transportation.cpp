@@ -1,14 +1,15 @@
 #include "transportation.h"
+#include <iostream>
 
 Transportation::Transportation() {}
 
-Transportation::Transportation(string t, float e)
+Transportation::Transportation(std::string t, float e)
 {
     this->type=t;
     this->emissions=e;
 }
 
-void Transportation::setType(const string t)
+void Transportation::setType(const std::string t)
 {
     this->type=t;
 }
@@ -18,7 +19,7 @@ void Transportation::setEmissions(const float e)
     this->emissions=e;
 }
 
-string Transportation::getType()
+std::string Transportation::getType()
 {
     return this->type;
 }
